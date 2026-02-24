@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RoyalVilla.DTO/RoyalVilla.DTO.csproj" Id="73dea41a-df88-49c9-b7ac-faf50b4cc53c" />
+  <Project Path="RoyalVillaWeb/RoyalVillaWeb.csproj" Id="50198c75-d5b0-440e-8284-89ccaf7dea33" />
+  <Project Path="RoyalVilla_API/RoyalVilla_API.csproj" />
+</Solution>
